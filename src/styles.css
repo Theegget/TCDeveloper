@@ -45,3 +45,14 @@ table{border-collapse:collapse}thead{background:#080808}th{color:#777;border-bot
 .auth-screen,.loading-screen{background:#000}.auth-card{background:#080808;border:1px solid #292929;border-radius:4px;box-shadow:none}
 @media(max-width:850px){.header-inner{gap:14px}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-card:nth-child(2){border-right:0}.stat-card:nth-child(3){padding-left:0}.overview-grid{grid-template-columns:1fr}.docs-layout{grid-template-columns:1fr}.docs-toc{position:static;flex-direction:row;flex-wrap:wrap}}
 @media(max-width:600px){.app-header{height:auto;min-height:64px}.header-inner{width:calc(100% - 30px);min-height:64px;flex-wrap:wrap;gap:8px;padding:10px 0}.primary-nav{order:3;width:100%;flex-basis:100%;justify-content:space-between;border-top:1px solid #222;padding-top:6px}.primary-nav button{padding:7px 8px;font-size:10px}.header-account{margin-left:auto}.header-account>span{display:none}.page-content{width:calc(100% - 32px);padding:30px 0 18px}.page-heading{align-items:flex-start;flex-direction:column}.page-heading>.button{width:100%}.stats-grid{grid-template-columns:1fr}.stat-card,.stat-card:first-child,.stat-card:nth-child(3){padding:13px 0;border-right:0;border-bottom:1px solid #222}.stat-card:last-child{border-bottom:0}.principles-grid,.guide-grid,.help-grid{grid-template-columns:1fr}.toolbar{align-items:flex-start;flex-direction:column}.search-box{max-width:none;width:100%}.page-footer{align-items:flex-start;flex-direction:column}.scope-options{grid-template-columns:1fr}}
+
+
+/* Simple TC style */
+:root { font-family: Arial, sans-serif; --bg: black; --panel: black; --panel2: black; --text: white; }
+body, .auth-screen, .auth-card, .sidebar, .topbar, .panel, .stat-card, .modal-card { background: black; color: white; box-shadow: none; border-radius: 0; }
+h1, h2, h3, .tc-mark { font-family: Arial, sans-serif; letter-spacing: normal; }
+button, .button, .button-primary, .button-secondary, .button-danger, .nav-item, .text-link { background: black; color: white; border: 1px solid white; border-radius: 0; transition: none; }
+button:hover:not(:disabled), .button:hover, .nav-item:hover, .text-link:hover { background: gray; color: white; }
+.auth-card button, .button { padding: 10px; }
+.auth-card { border: 1px solid white; }
+.tc-mark, .badge, .workspace-switcher, .field input, .field textarea { border-radius: 0; }
